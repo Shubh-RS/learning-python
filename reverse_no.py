@@ -6,5 +6,5 @@ def reversse_no(n):
         n=n//10
         reverse_no=(reverse_no*10)+number
     return reverse_no
-
+# you can reverse any no in the bracket given below
 print(reversse_no(556756))
